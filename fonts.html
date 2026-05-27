@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выбор шрифта</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400;1,6..96,700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue:   #215388;
+      --yellow: #EEECC1;
+      --beige:  #FCFAF2;
+    }
+
+    body {
+      background: #f0ede4;
+      font-family: 'Jost', sans-serif;
+      color: var(--blue);
+      padding: 40px 20px;
+    }
+
+    h2 {
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--blue);
+      opacity: 0.4;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--beige);
+      padding: 40px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .font-label {
+      font-size: 9px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      opacity: 0.35;
+    }
+
+    /* A — Playfair */
+    .a .hero { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 52px; line-height: 1.0; color: var(--blue); }
+    .a .sub  { font-family: 'Playfair Display', serif; font-size: 13px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--blue); opacity: 0.7; }
+    .a .body { font-family: 'Jost', sans-serif; font-size: 13px; line-height: 1.65; opacity: 0.65; }
+    .a .tag  { font-family: 'Playfair Display', serif; font-style: italic; font-size: 16px; opacity: 0.55; }
+
+    /* B — EB Garamond */
+    .b .hero { font-family: 'EB Garamond', serif; font-weight: 600; font-size: 60px; line-height: 1.0; color: var(--blue); }
+    .b .sub  { font-family: 'EB Garamond', serif; font-size: 14px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blue); opacity: 0.65; }
+    .b .body { font-family: 'Jost', sans-serif; font-size: 13px; line-height: 1.65; opacity: 0.65; }
+    .b .tag  { font-family: 'EB Garamond', serif; font-style: italic; font-size: 17px; opacity: 0.55; }
+
+    /* C — Bodoni */
+    .c .hero { font-family: 'Bodoni Moda', serif; font-weight: 700; font-size: 50px; line-height: 1.0; color: var(--blue); }
+    .c .sub  { font-family: 'Bodoni Moda', serif; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blue); opacity: 0.7; }
+    .c .body { font-family: 'Jost', sans-serif; font-size: 13px; line-height: 1.65; opacity: 0.65; }
+    .c .tag  { font-family: 'Bodoni Moda', serif; font-style: italic; font-size: 16px; opacity: 0.55; }
+
+    .divider { height: 1px; background: var(--blue); opacity: 0.1; }
+
+    .badge {
+      display: inline-block;
+      background: var(--blue);
+      color: var(--yellow);
+      font-size: 9px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      align-self: flex-start;
+    }
+
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Выберите шрифт для заголовков · body-шрифт Jost у всех одинаковый</h2>
+
+  <div class="grid">
+
+    <!-- A: Playfair Display -->
+    <div class="card a">
+      <div class="font-label">A &nbsp;·&nbsp; Playfair Display</div>
+      <div class="hero">Полинкин<br>День</div>
+      <div class="sub">— Capri Club —</div>
+      <div class="divider"></div>
+      <div class="tag">Временно перенесёмся на итальянский остров</div>
+      <div class="body">В этом бесконечно сложном мире хочется хотя бы раз в год собрать только тех, кто важен.</div>
+      <div class="badge">Fashion · Editorial · Vogue</div>
+    </div>
+
+    <!-- B: EB Garamond -->
+    <div class="card b">
+      <div class="font-label">B &nbsp;·&nbsp; EB Garamond</div>
+      <div class="hero">Полинкин<br>День</div>
+      <div class="sub">— Capri Club —</div>
+      <div class="divider"></div>
+      <div class="tag">Временно перенесёмся на итальянский остров</div>
+      <div class="body">В этом бесконечно сложном мире хочется хотя бы раз в год собрать только тех, кто важен.</div>
+      <div class="badge">Quiet Luxury · Old Money</div>
+    </div>
+
+    <!-- C: Bodoni Moda -->
+    <div class="card c">
+      <div class="font-label">C &nbsp;·&nbsp; Bodoni Moda</div>
+      <div class="hero">Полинкин<br>День</div>
+      <div class="sub">— Capri Club —</div>
+      <div class="divider"></div>
+      <div class="tag">Временно перенесёмся на итальянский остров</div>
+      <div class="body">В этом бесконечно сложном мире хочется хотя бы раз в год собрать только тех, кто важен.</div>
+      <div class="badge">Italian High Fashion · Sorrentino</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
